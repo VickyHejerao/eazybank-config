@@ -4,7 +4,7 @@ cards:
   message: "Welcome to EazyBank Cards Production-Service"
   contactDetails:
     name: "EazyBank Cards Production-Support"
-    email: "support-prod@eazyBank.com"
+    email: "{cipher}9f9ef075863c81021b4c599990fc6e43d8444be32ccf83c1276f10379f5aa7175e9c20568eccf801e72a3a9cd5520a35"
   onCallSupport:
     - "800-PROD-5555"
     - "800-PROD-6666"
