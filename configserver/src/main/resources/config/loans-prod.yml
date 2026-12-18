@@ -1,0 +1,10 @@
+build-version: "2.0.0-PROD"
+
+loans:
+  message: "Welcome to EazyBank Loans Production-Service"
+  contactDetails:
+    name: "EazyBank-Loans Production-Support"
+    email: "support-prod@eazyBank.com"
+  onCallSupport:
+    - "800-PROD-5555"
+    - "800-PROD-6666"

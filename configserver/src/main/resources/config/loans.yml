@@ -1,0 +1,10 @@
+build-version: "2.0.0"
+
+loans:
+  message: "Welcome to EazyBank Loans Local-Service"
+  contactDetails:
+    name: "EazyBank-Loans Local-Developer"
+    email: "vh-local@eazyBank.com"
+  onCallSupport:
+    - "800-123-453"
+    - "800-123-454"

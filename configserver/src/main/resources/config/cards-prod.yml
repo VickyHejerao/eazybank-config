@@ -1,0 +1,10 @@
+build-version: "1.0.0-PROD"
+
+cards:
+  message: "Welcome to EazyBank Cards Production-Service"
+  contactDetails:
+    name: "EazyBank Cards Production-Support"
+    email: "support-prod@eazyBank.com"
+  onCallSupport:
+    - "800-PROD-5555"
+    - "800-PROD-6666"

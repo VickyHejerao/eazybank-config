@@ -1,0 +1,10 @@
+build-version: "1.0.0"
+
+cards:
+  message: "Welcome to EazyBank Cards Local-Service"
+  contactDetails:
+    name: "EazyBank Cards Local-Developer"
+    email: "vh-local@eazyBank.com"
+  onCallSupport:
+    - "800-123-453"
+    - "800-123-454"

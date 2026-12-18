@@ -1,0 +1,10 @@
+build-version: "1.0.0-QA"
+
+cards:
+  message: "Welcome to EazyBank Cards QA-Service"
+  contactDetails:
+    name: "EazyBank Cards QA-Developer"
+    email: "vh-qa@eazyBank.com"
+  onCallSupport:
+    - "800-QA-1111"
+    - "800-QA-2222"
