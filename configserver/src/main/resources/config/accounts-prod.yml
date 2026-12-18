@@ -4,7 +4,7 @@ accounts:
   message: "Welcome to EazyBank Accounts Production-Service"
   contactDetails:
     name: "EazyBank Production-Support"
-    email: "support-prod@eazyBank.com"
+    email: "{cipher}1d882ce941718f339a51b2c977a48c2661b13969044c90ba67fd5d770317adfa564f0a97bc0b61791d8c9b091ddeffb4"
   onCallSupport:
     - "800-PROD-5555"
     - "800-PROD-6666"
