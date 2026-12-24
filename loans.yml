@@ -1,0 +1,8 @@
+loans:
+  message: "Welcome to EazyBank Loans QA-Service"
+  contactDetails:
+    name: "EazyBank QA-Developer - Loans"
+    email: "vh-qa@eazyBank.com"
+  onCallSupport:
+    - "800-QA-1111"
+    - "800-QA-2222"
