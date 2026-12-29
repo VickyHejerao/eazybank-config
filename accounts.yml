@@ -8,3 +8,12 @@ accounts:
   onCallSupport:
     - "800-PROD-5555"
     - "800-PROD-6666"
+
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
